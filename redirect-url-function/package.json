@@ -1,0 +1,25 @@
+{
+  "name": "redirect-url-function",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node ./src/index.ts",
+    "build": "npx esbuild src/index.ts --bundle --platform=node --target=node24 --outfile=dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.161",
+    "@types/node": "^25.9.0",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.1040.0",
+    "@aws-sdk/lib-dynamodb": "^3.1040.0",
+    "dotenv": "^17.4.2",
+    "random-string-generator": "^1.0.7"
+  }
+}
